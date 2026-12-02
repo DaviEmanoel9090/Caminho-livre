@@ -38,13 +38,13 @@ Até o momento, o protótipo apresenta:
 
 Link para acessar o protótipo: https://www.figma.com/design/SUXsySGGdHxKw8XKJFL22Z/Caminho-Livre---Prot%C3%B3tipo?node-id=0-1&t=FoPImFpJiXy7vMcy-1
 
-Ferramentas utilizadas
 
+Ferramentas:
 - Figma: utilizado para criar as telas e o protótipo da plataforma.
 - Ferramenta de edição: 
 - Outras ferramentas:
 
-## Sobre o protótipo
+## Sobre o prototipo
 
 Atualmente, o Caminho Livre é um protótipo conceitual, desenvolvido para apresentar a ideia da plataforma.
 
