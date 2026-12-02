@@ -44,8 +44,7 @@ Link para acessar o protótipo: https://www.figma.com/design/SUXsySGGdHxKw8XKJFL
 
 # Ferramentas:
 - Figma: utilizado para criar as telas e o protótipo da plataforma.
-- Ferramenta de edição: 
-- Outras ferramentas:
+- Ferramenta de edição: PICTORY
 
 ## Sobre o prototipo
 
