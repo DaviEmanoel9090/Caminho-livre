@@ -55,6 +55,3 @@ Por isso, as rotas, os tempos estimados e as informações sobre os obstáculos 
 - Davi Emanoel Campos Mendonça - 04117215
 - Caio Kaiki Martins Uikawa - 04158746
 - Renan Almeida
-
-edeiros Costa  
-**Semestre:** 2026.2
