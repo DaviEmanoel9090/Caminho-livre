@@ -41,8 +41,8 @@ Link para acessar o protótipo: https://www.figma.com/design/SUXsySGGdHxKw8XKJFL
 ## Ferramentas utilizadas
 
 - Figma: utilizado para criar as telas e o protótipo da plataforma.
-- [Ferramenta de edição]: utilizada na produção do vídeo de apresentação.
-- [Outras ferramentas]: adicionar, caso tenham sido utilizadas.
+- Ferramenta de edição: 
+- Outras ferramentas:
 
 ## Sobre o protótipo
 
@@ -54,4 +54,4 @@ Por isso, as rotas, os tempos estimados e as informações sobre os obstáculos 
 
 - Davi Emanoel Campos Mendonça - 04117215
 - Caio Kaiki Martins Uikawa - 04158746
-- Renan Almeida
+- Paulo Renan Santana de Almeida 04164332
