@@ -10,6 +10,9 @@ Sabemos que situações como calçadas quebradas, falta de rampas e obstáculos 
 
 Pensando nisso, tivemos a ideia de criar uma plataforma onde os usuários possam consultar informações sobre as condições dos trajetos e compartilhar problemas de acessibilidade encontrados pelo caminho
 
+## Link do video
+https://drive.google.com/file/d/1aC5UhZpEc3RcwpwIHdPMGyhU6QqNGyHW/view
+
 ## Como funciona a ideia?
 
 O Caminho Livre foi pensado para reunir algumas funcionalidades:
