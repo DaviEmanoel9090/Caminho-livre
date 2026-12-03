@@ -8,6 +8,7 @@ Além disso, a plataforma possui uma proposta colaborativa, permitindo que os pr
 
 Atualmente, o projeto ainda está em fase conceitual, com possibilidade de expansão por meio da inclusão de novas funcionalidades e de futuros aprimoramentos.
 
+Link do protótipo: https://www.figma.com/design/SUXsySGGdHxKw8XKJFL22Z/Caminho-Livre---Prot%C3%B3tipo?node-id=0-1&t=Fm4wTar2bwtB37J9-1
 
 ## Integrantes
 - Davi Emanoel Campos Mendonça - 04117215
